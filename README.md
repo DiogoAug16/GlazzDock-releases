@@ -1,8 +1,8 @@
 # GlazzDock
 
-<img src="icone.png" width="96" alt="Ícone do GlazzDock: dois Z de vidro líquido" />
+<img src="icone.png" width="96" alt="Ícone do GlazzDock: dois Z de vidro" />
 
-Dock, barra de menu, Launchpad, Busca e Central de Controle para Windows 11, em Liquid Glass.
+Dock, barra de menu, Painel de apps, Busca e Controles para Windows 11, em vidro fluido.
 
 Este repositório guarda os instaladores e as mudanças de cada versão. É daqui que o GlazzDock se atualiza.
 
