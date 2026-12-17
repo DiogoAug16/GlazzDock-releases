@@ -31,7 +31,7 @@ Apps fixos e abertos, que crescem sob o ponteiro. Arraste para mudar a ordem. El
 
 ### Prévias das janelas
 
-Pare o ponteiro sobre um app aberto para ver as janelas dele.
+Pare o ponteiro sobre um app aberto para ver as janelas dele, ao vivo. Vêm desligadas: ligue em Opções do GlazzDock… › Dock.
 
 ![Prévias das janelas de um app](imagens/previas.gif)
 
