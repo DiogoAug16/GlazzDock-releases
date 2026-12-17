@@ -1,6 +1,4 @@
-# GlazzDock
-
-<img src="icone.png" width="96" alt="Ícone do GlazzDock: dois Z de vidro" />
+# <img src="icone.png" width="48" align="center" alt="Ícone do GlazzDock: dois Z de vidro" /> GlazzDock
 
 Dock, barra de menu, Painel de apps, Busca e Controles para Windows 11, em vidro fluido.
 
