@@ -1,19 +1,21 @@
-# <img src="icone.png" width="40" align="top" alt="Ícone do GlazzDock: dois Z de vidro" /> GlazzDock
+# <img src="icone.png" width="40" align="top" alt="Ícone do OrlaDesk: um anel de vidro sobre o pôr do sol no mar" /> OrlaDesk
 
 Dock, barra de menu, Painel de apps, Busca e Controles para Windows 11, em vidro fluido.
 
 ![Visão geral: barra de menu, dock e Controles](imagens/visao-geral.png)
 
-Este repositório guarda os instaladores e as mudanças de cada versão. É daqui que o GlazzDock se atualiza.
+Este repositório guarda os instaladores e as mudanças de cada versão. É daqui que o OrlaDesk se atualiza.
+
+Até a versão 0.4.0 ele se chamava GlazzDock. Quem já tem o GlazzDock instalado recebe o OrlaDesk pela atualização de sempre, com as opções, os apps fixos e a arrumação do Painel de apps.
 
 ## Instalar
 
-1. Baixe o `GlazzDock-Setup` da [versão mais recente](https://github.com/DiogoAug16/GlazzDock-releases/releases/latest).
+1. Baixe o `OrlaDesk-Setup` da [versão mais recente](https://github.com/DiogoAug16/OrlaDesk-releases/releases/latest).
 2. Abra o arquivo. Não precisa de administrador.
 
 O instalador ainda não tem certificado da Microsoft, então o Windows pode mostrar "O Windows protegeu o computador". Para seguir, clique em Mais informações e em Executar assim mesmo.
 
-Depois de instalado, as versões novas aparecem em Opções › Opções do GlazzDock… › Atualizações.
+Depois de instalado, as versões novas aparecem em Opções › Opções do OrlaDesk… › Atualizações.
 
 ## Como ele é
 
@@ -29,7 +31,7 @@ Apps fixos e abertos, que crescem sob o ponteiro. Arraste para mudar a ordem. El
 
 ### Prévias das janelas
 
-Pare o ponteiro sobre um app aberto para ver as janelas dele, ao vivo. Vêm desligadas: ligue em Opções do GlazzDock… › Dock.
+Pare o ponteiro sobre um app aberto para ver as janelas dele, ao vivo. Vêm desligadas: ligue em Opções do OrlaDesk… › Dock.
 
 ![Prévias das janelas de um app](imagens/previas.gif)
 
@@ -53,7 +55,7 @@ Wi-Fi, Bluetooth, brilho, volume, tema e o que está tocando, com Alt+Shift+C. V
 
 ### Barra de menu
 
-Os menus do app em uso, ícones ocultos, clima, relógio e calendário, no lugar da barra de tarefas. A original volta quando você sai do GlazzDock.
+Os menus do app em uso, ícones ocultos, clima, relógio e calendário, no lugar da barra de tarefas. A original volta quando você sai do OrlaDesk.
 
 ![Menu Arquivo aberto na barra de menu](imagens/barra-menus.png)
 
@@ -63,8 +65,8 @@ Os menus do app em uso, ícones ocultos, clima, relógio e calendário, no lugar
 
 ## Conferir a assinatura
 
-Cada instalador é assinado com [minisign](https://jedisct1.github.io/minisign/), e o GlazzDock recusa uma atualização sem essa assinatura. Para conferir à mão, com o arquivo `.minisig` na mesma pasta:
+Cada instalador é assinado com [minisign](https://jedisct1.github.io/minisign/), e o OrlaDesk recusa uma atualização sem essa assinatura. Para conferir à mão, com o arquivo `.minisig` na mesma pasta, troque X.Y.Z pela versão baixada:
 
 ```powershell
-minisign -V -p glazzdock.pub -m GlazzDock-Setup-0.1.0.exe
+minisign -V -p orladesk.pub -m OrlaDesk-Setup-X.Y.Z.exe
 ```
